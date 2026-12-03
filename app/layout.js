@@ -8,6 +8,7 @@ export const metadata = {
   title,
   description,
   applicationName: '책 쉼표',
+  verification: { google: 'DrJ4NNaQ8LWz9pjfAy_BO58aSSuAeqPzyDb2027i4Hc' },
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },
   openGraph: { title, description, url: siteUrl, siteName: '책 쉼표', locale: 'ko_KR', type: 'website' },
